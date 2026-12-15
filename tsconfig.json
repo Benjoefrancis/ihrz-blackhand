@@ -33,6 +33,7 @@
 	"exclude": [
 		"/.github",
 		"./node_modules",
-		"./draft"
+		"./draft",
+		"./test"
 	]
 }
